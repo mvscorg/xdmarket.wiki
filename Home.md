@@ -4,7 +4,7 @@ We are developing a decentralized market to reward developers and leverage the w
 
 # Repo Organization
 
-This has evolved into a three-repo project.  This repo has the Dapp code and is the only repo that is currently private.  All repos will eventually be public.  See the user docs for an intro.  
+This repo has the Dapp code.  See the User Docs repo for an intro.
 
 ## Decentralized App: [xdmarket](https://github.com/mvscorg/xdmarket/) - private for the moment.
 
@@ -12,7 +12,7 @@ This has evolved into a three-repo project.  This repo has the Dapp code and is 
 
 ## Oracle and Web2 app: [mvscim](https://github.com/mvscorg/mvscim) - public
 
-We might rename and/or consolidate those, and we will probably add one or more repos for the reward algorithm at some point.
+We might rename and/or consolidate those, and we will probably add one or more repos for payout algorithms at some point.
 
 # Status: 
 
@@ -32,7 +32,7 @@ Please see the [[Development Environment|Development Environment]] page to get s
 
 See the [[Dapp Design|Dapp Design]] page to discuss the prototype for now.
 
-# Demos, etc.
+# D
 
 We are not ready for a demo, but we will want to do this to get feedback, so Don has started prepping an outline:
 
