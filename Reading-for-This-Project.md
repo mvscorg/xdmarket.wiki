@@ -1,0 +1,41 @@
+Right now I am numbering these sequentially, starting with 1 at the top of each section.  We probably want a better way to index these.
+
+## Prediction Markets and Scoring Rules
+
+1) Elicitation of Personal Probabilities and Forecasts. L. J. Savage, Journal of the American Statistical Association, 66(336):783-801, 1971.
+
+2) Strictly Proper Scoring Rules, Prediction and Estimation. T. Gneiting and A. E. Raftery, Journal of the American Statistical Association, 2007.
+
+3) https://www.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf
+
+4) Logarithmic Market Scoring Rules for Modular Combinatorial Information Aggregation. R. Hanson, Journal of Prediction Markets, 1(1):3-15, 2007. 
+
+5) http://mason.gmu.edu/~rhanson/mktscore.pdf
+
+6) http://authors.library.caltech.edu/44358/1/wp1131.pdf
+
+7) http://shiftleft.com/mirrors/www.hpl.hp.com/research/idl/papers/future/future.pdf
+
+8) http://www.cs.cmu.edu/~aothman/ghpm.pdf
+
+9) https://www.stat.berkeley.edu/~aldous/157/Papers/GooglePredictionMarketPaper.pdf
+
+10) http://www.eecs.harvard.edu/cs286r/courses/fall12/papers/Journal%20of%20the%20American%20Statistical%20Association%201971%20Savage.pdf
+
+11) Basics of scoring rules from lesswrong: https://wiki.lesswrong.com/wiki/Scoring_rule
+
+## OSS Health metrics and arguments for and against OSS
+
+1) http://www.fordfoundation.org/library/reports-and-studies/roads-and-bridges-the-unseen-labor-behind-our-digital-infrastructure/
+
+2) http://flosshub.org/system/files/kalweykoothslangenfurth.pdf
+
+3) https://lists.linuxfoundation.org/mailman/roster/oss-health-metrics
+
+## General reading
+
+1) https://blog.zgp.org/the-third-connection-in-benkler-s-tripod/
+
+2) https://blog.zgp.org/transactions-from-a-future-software-market/
+
+3) Dominant assurance markets - project proposer must have skin in the game - http://mason.gmu.edu/~atabarro/PrivateProvision.pdf
