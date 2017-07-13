@@ -1,5 +1,9 @@
 Right now I am numbering these sequentially, starting with 1 at the top of each section.  We probably want a better way to index these.
 
+## CryptoCurrency backgrounders
+
+1) For stablecoin/govcoin/apicoin division and market logic: https://steem.io/SteemWhitePaper.pdf
+
 ## Prediction Markets and Scoring Rules
 
 1) Elicitation of Personal Probabilities and Forecasts. L. J. Savage, Journal of the American Statistical Association, 66(336):783-801, 1971.
