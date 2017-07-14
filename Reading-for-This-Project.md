@@ -2,7 +2,29 @@ Right now I am numbering these sequentially, starting with 1 at the top of each 
 
 ## CryptoCurrency backgrounders
 
-1) For stablecoin/govcoin/apicoin division and market logic: https://steem.io/SteemWhitePaper.pdf
+### Interesting token-based incentivization systems with stablecoins:
+
+1) Steem: https://steem.io/SteemWhitePaper.pdf
+
+2) Maker Sai: https://blog.makerdao.com/2017/06/05/introducing-sai/
+
+### Innovative networks
+
+1) Bitcoin (decentralized consensus): https://bitcoin.org/bitcoin.pdf
+
+2) Ethereum (add a turing complete evm): https://github.com/ethereum/wiki/wiki/White-Paper
+
+3) Dash (add a governeance DAO with two-tier net and some other neat stuff): 
+
+Whitepaper: https://dashpay.atlassian.net/wiki/display/DOC/Whitepaper
+
+Explanatory videos: https://dashpay.atlassian.net/wiki/display/DOC/DASH+School
+
+Interview with the creator: https://www.dash.org/2017/07/07/evanonthecryptoshow.html
+
+### Other neat token systems:
+
+1) District0x: https://district0x.io/docs/district0x-whitepaper.pdf
 
 ## Prediction Markets and Scoring Rules
 
