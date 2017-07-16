@@ -2,7 +2,11 @@
 
 # Market Contract - V0 - tooling up
 
-In V0, we have the following constraints:
+## Goal
+
+Code up a smart contract, with a full suite of unit tests, that demonstrates a successful Reward transaction. 
+
+## Constraints:
 
 * One contract
 * No UI.
