@@ -1,7 +1,14 @@
 Right now I am numbering these sequentially, starting with 1 at the top of each section.  We probably want a better way to index these.
 
+## General reading and good Starting Points
 
-## Prediction Markets and Scoring Rules
+1) https://blog.zgp.org/the-third-connection-in-benkler-s-tripod/
+
+2) https://blog.zgp.org/transactions-from-a-future-software-market/
+
+3) Dominant assurance markets - project proposer must have skin in the game - http://mason.gmu.edu/~atabarro/PrivateProvision.pdf
+
+## Algorithms - Prediction Markets, Scoring Rules, Payout Rules, etc.
 
 1) Elicitation of Personal Probabilities and Forecasts. L. J. Savage, Journal of the American Statistical Association, 66(336):783-801, 1971.
 
@@ -24,6 +31,8 @@ Right now I am numbering these sequentially, starting with 1 at the top of each 
 10) http://www.eecs.harvard.edu/cs286r/courses/fall12/papers/Journal%20of%20the%20American%20Statistical%20Association%201971%20Savage.pdf
 
 11) Basics of scoring rules from lesswrong: https://wiki.lesswrong.com/wiki/Scoring_rule
+
+12) Payout Rules considering root cause bugs - Rao et. al. - https://dash.harvard.edu/bitstream/handle/1/33009631/Rao_witec14.pdf?sequence=1
 
 ## OSS Health metrics and arguments for and against OSS
 
@@ -61,10 +70,4 @@ Interview with the creator: https://www.dash.org/2017/07/07/evanonthecryptoshow.
 
 2) District0x adds market features to Aragon: https://district0x.io/docs/district0x-whitepaper.pdf
 
-## General reading
 
-1) https://blog.zgp.org/the-third-connection-in-benkler-s-tripod/
-
-2) https://blog.zgp.org/transactions-from-a-future-software-market/
-
-3) Dominant assurance markets - project proposer must have skin in the game - http://mason.gmu.edu/~atabarro/PrivateProvision.pdf
