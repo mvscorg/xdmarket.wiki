@@ -58,9 +58,6 @@ mapping(uint => user;) users;
 #### publishReward(user, issue, amount, end_date)
 Publishes an im_contract of type reward for a user.  Puts their cash into the contracts escrow account.
 
-#### publishForecast(user, issue_criteria, amount, end_date)
-Publishes an im_contract of type forecast. Puts their cash into a the contracts escrow account.
-
 #### counterpartyImContract(user, im_contract_id)
 Takes the other side of a im_contract for a user. Puts their cash into an escrow account. Registers contract as live until a certain date.
 
