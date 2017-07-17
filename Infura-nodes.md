@@ -1,6 +1,8 @@
 
 # Infura_One
 
+
+
 This is a bit of a project to get going with truffle:
 
 http://truffleframework.com/tutorials/using-infura-custom-provider
@@ -9,11 +11,11 @@ To get started, use the following provider URLs in your code (in place of localh
 
 Main Ethereum Network
 
-https://mainnet.infura.io/vbcaWiGJD87Y8djNhRNY 
+https://mainnet.infura.io/key
 
 Test Ethereum Network (Morden)
 
-https://ropsten.infura.io/vbcaWiGJD87Y8djNhRNY 
+https://ropsten.infura.io/key
 
 IPFS Gateway
 
@@ -23,4 +25,4 @@ IPFS RPC
 
 https://ipfs.infura.io:5001 
 
-The access key is in the URLs: vbcaWiGJD87Y8djNhRNY
+The access key is in the URLs: key
