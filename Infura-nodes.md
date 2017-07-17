@@ -1,7 +1,7 @@
 
 # Infura_One
 
-
+Had to reset the wiki to pull the key when we made it public.
 
 This is a bit of a project to get going with truffle:
 
