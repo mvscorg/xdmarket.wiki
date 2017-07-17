@@ -2,6 +2,8 @@
 
 # Market Contract - V0 - tooling up
 
+Milestone: https://github.com/mvscorg/xdmarket/milestone/2
+
 ## Goal
 
 Code up a smart contract, with a full suite of unit tests, that demonstrates a successful Reward transaction. 
