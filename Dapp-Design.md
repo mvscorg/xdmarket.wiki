@@ -5,6 +5,8 @@
 
 ## Big list of features we want 
 
+### Dapp
+
 * Futures - as described elsewhere
 
 * Payout algo contracts for installment or other payout mechanisms
@@ -25,6 +27,10 @@
 
 * Restrict reward to a github ID - "I will pay X if Y is closed by DATE by PERSON" 
 
+### Oracle (should move to oracle repo):
+
 * Feedback to github of market data.  Start with a repo badge (https://github.com/dwyl/repo-badges) to take you to the market, and then see if we can extend that on a per-issue basis somehow, perhaps by allowing the oracle to use labels.
+
+* Restriction modes: Aside from resticting the issues allowed - we might want a setting to restrict the update of issues until they have been checked by the admin.
 
 **See also:** [User Docs](https://mvscorg.github.io/mozdm-design/)
