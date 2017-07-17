@@ -15,6 +15,7 @@ Code up a smart contract, with a full suite of unit tests, that demonstrates a s
 * Only user info available is the ethereum account of that user.  No logins.
 * Only one person can take the other side of a contract, and they must take the entire contract amount as a counterparty.
 * No escrow accounts in this version - all eth goes into the main account
+* This milestone just covers the smart contracts and assumes no oracle or user interface - it runs on unit tests.
 
 ## Data Structures
 
