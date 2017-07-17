@@ -1,6 +1,30 @@
 
-[[Dapp-V0-Functional-Specs|Dapp-V0-Functional-Specs]]
+[[Dapp-V0-Functional-Specs|Dapp-V0-Functional-Specs]] - basic success flow of minimal smart contract
 
-[[Dapp-V0.1-Functional-Specs|Dapp-V0.1-Functional-Specs]]
+[[Dapp-V0.1-Functional-Specs|Dapp-V0.1-Functional-Specs]] - minimal dapp ui to go with the V0 contract
+
+## Big list of features we want 
+
+* Futures - as described elsewhere
+
+* Payout algo contracts for installment or other payout mechanisms
+
+* Scoring algo contracts for user reputation
+
+* User data - we want pseudonymous users, but it would be nice to allow them to register metdata.
+
+* ERC20 contracts - all bounties and forecasts are tradeable.
+
+* User portfolios - a user contract is created at signup that holds all their bid contracts - it's tradable as well as a derivative.
+
+* Whisper - add secure messaging between users
+
+* Crowdfunding - make it possible to add to a reward or a future contract - join in with others.
+
+* Crowdfunding milestones - make it possible to build a milestone and payout each time an issue that is declared in that milestone is resolved.
+
+* Restrict reward to a github ID - "I will pay X if Y is closed by DATE by PERSON" 
+
+* Feedback to github of market data.  Start with a repo badge (https://github.com/dwyl/repo-badges) to take you to the market, and then see if we can extend that on a per-issue basis somehow, perhaps by allowing the oracle to use labels.
 
 **See also:** [User Docs](https://mvscorg.github.io/mozdm-design/)
