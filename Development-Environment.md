@@ -18,6 +18,10 @@ We should develop in solidity and javascript, using the standard libraries provi
 
 For python development, I recommend piper merriams stuff - it's the gold standard: https://github.com/pipermerriam.  There are other server-side web3 tools available for other languages.  Andy is looking into this.
 
+#### Oraclize.it
+
+Check out Oraclize.it - they have an IDE and code examples and already have TLS-Notary and other confidence enhancing features implemented.  StackExchange uses their service for [a bounty app](http://dapps.oraclize.it/stackexchange-v2/#/stackexchange-v2/) that rewards answers to questions.
+
 ### Available synced ethereum nodes and virts:
 
 * Linux Virts: We have geth syncing testnet on the linode "wfpbb".  Andy has a linode virt up running a web2 app.
