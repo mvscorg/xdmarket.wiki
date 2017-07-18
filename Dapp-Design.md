@@ -35,6 +35,6 @@
 
 ### Random feature ideas:
 
-* Need to coordinate with Malvika to see what kind of reporting we want to conduct research.  We need researchy-type questions so we can start to see what should be collected, i.e. How effective are arbitraguers in addressing project management needs?  How effective are they as recruiters?
+* Need to coordinate with Malvika to see what kind data researchers can use to learn how we might collect it into reports.  We need researchy-type questions so we can start to see what should be collected, i.e. How effective are arbitraguers in addressing project management needs?  How effective are they as recruiters?
 
 **See also:** [User Docs](https://mvscorg.github.io/mozdm-design/)
