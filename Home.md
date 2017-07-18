@@ -6,7 +6,7 @@ We are developing a decentralized market to reward developers and leverage the w
 
 This repo has the Dapp code.  See the User Docs repo for an intro.
 
-## Decentralized App: [xdmarket](https://github.com/mvscorg/xdmarket/) - private for the moment.
+## Decentralized App: [xdmarket](https://github.com/mvscorg/xdmarket/) - public
 
 ## User docs: [mozdm-design](https://github.com/mvscorg/mozdm-design) - public
 
