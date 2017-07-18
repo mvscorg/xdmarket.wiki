@@ -3,6 +3,10 @@
 
 [[Dapp-V0.1-Functional-Specs|Dapp-V0.1-Functional-Specs]] - minimal dapp ui to go with the V0 contract
 
+## IPC Discussion
+
+[[https://github.com/mvscorg/xdmarket/wiki/images/bugmarket_ipc_discussion.png]]
+
 ## Big list of features we want 
 
 ### Dapp
