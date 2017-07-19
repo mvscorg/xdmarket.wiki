@@ -1,6 +1,6 @@
 A [Mountain View Smart Contracts](http://mountainviewsmartcontracts.com/) project.
 
-We are developing a decentralized market to reward developers and leverage the wisdom of crowds to inform development teams.
+We are developing a decentralized market to connect peer-production to capital incentives.
 
 # Repo Organization
 
