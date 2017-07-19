@@ -6,13 +6,13 @@ We are developing a decentralized market to reward developers and leverage the w
 
 This repo has the Dapp code.  See the User Docs repo for an intro.
 
+NOTE: We are in the process of renaming and consolidating these repos, and we will probably add one or more repos for payout algorithms at some point.
+
 ## Decentralized App: [xdmarket](https://github.com/mvscorg/xdmarket/) - public
 
 ## User docs: [mozdm-design](https://github.com/mvscorg/mozdm-design) - public
 
 ## Oracle and Web2 app: [mvscim](https://github.com/mvscorg/mvscim) - public
-
-We might rename and/or consolidate those, and we will probably add one or more repos for payout algorithms at some point.
 
 # Status: 
 
