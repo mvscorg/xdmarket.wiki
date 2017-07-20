@@ -47,7 +47,7 @@ Users create "wallets" that consist of a public and private key pair.  Owning th
 
 Bitcoin is byzantine fault tolerant by nature of it's proof of work system and it's use of signed communications.
 
-What you get is peer-peer network of miners that are incentivized to do the work required to process transactions and 
+What you get is peer-peer network of miners that are incentivized to do the work required to process transactions.
 
 If you have more hash power than half the bitcoin network, you can basically take it over.  The network currently uses as much electricity as the country of Ireland does.
 
