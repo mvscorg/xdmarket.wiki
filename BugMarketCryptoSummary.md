@@ -89,7 +89,7 @@ They do some mixing for privacy and stuff but the two-tier mining services and D
 
 ### Steem
 
-Steem is a medium.com clone that incentivizes people to write stories with their own blockchain-based currencies.
+Steem is a medium.com clone. Using Steems bespoke blockchain based currencies, Steem incentivizes people to write stories and rate stories in a way that the community appreciates.
 
 Steem is not built on any other blockchain.  They implemented their own blockchain, have their own networks of miners, oracles, and other stuff.  They have a hybrid of Proof of Work and reputation-based voting to create new blocks - some nodes are miners, some are "witnesses".
 
@@ -97,27 +97,30 @@ I think it's way more complex than would be required if implemented on the ether
 
 The way it works is that the network creates a few tokens (currencies) when new blocks are mined - Steem (STEEM),  Steem Power (SP), and Steem Dollars.
 
-You get awarded STEEM when people vote up your blog post.  They actually reward a half-dozen different activities that are positive for the content and quality of the net and measurable - I just don't have time to tease them back out of the whitepaper and list them here.  You can WORK in this way.  10% of the market cap of STEEM each year gets distributed to users who write good stuff (according to the network). 
+You get awarded STEEM when people vote up your blog post.  They actually reward a half-dozen different activities that are positive for the content and quality of the net and are measurable - I just don't have time to tease them back out of the whitepaper and list them here.  You can WORK-IN (earn by working) this way.  10% of the market cap of STEEM each year gets distributed to users who write stuff that the Steem community digs. 
 
-There are a wide variety of tactics employed to avoid gaming voting.  You'll see that throughout the whitepaper - the network utilizes many mechanisms to avoid gaming each gamable activity.  They are resistant to botnets and mining pools due to the vesting period required in converting 
+There are a wide variety of tactics employed to avoid gaming voting.  You'll see that throughout the whitepaper - the network utilizes many mechanisms to avoid gaming each gamable activity.  Too many to cover here.
 
-STEEM is highly inflationary.  You don't want to hold it.  You can convert it to SP, or sell it for SMD.
+The STEEM token is highly inflationary.  You don't want to hold it.  You can convert it to SP, or sell it for SMD.
 
 SP is used to vote up and vote down stories and is non-transferrable.  It's a "power"-type token.  It's used for modifying the platform.  STEEM is easy to convert to SP - instant.  SP can be converted to STEEM only over two years in 104 equal payments.  And, if you just sit on SP, you will accrue STEEM, as interest.  So they want you to be a long-term holder and user of SP.  They incentivize involvement.  
 
-STEEM is a intermediate token for holders that the network design uses to implement characteristics of the other two tokens.  Smart, huh?
+STEEM is a intermediate token that is used to implement characteristics of the other two tokens.  Smart, huh?
 
 SMD is a stable-token that is tradable for a dollars worth of STEEM.  You can BUY IN by buying SMD.
 
-Liquidity providers are part of the steem network and always keep that one dollars worth of STEEM offer open.  You hold SMD, it's like holding USD, but SMD also accrues interest.  This is set by the network to encourage holding when needed.  But if SMD is trading above a dollar, interest is cut off.
+Liquidity providers are part of the steem network and always keep that one dollars worth of STEEM offer open.  You hold SMD, it's like holding USD, but SMD also accrues interest.  This is set by the network to encourage holding when needed.  But if SMD is trading above a dollar, interest is cut off.  
+
+The steem network retains a pool of oracles that compare the price of SMD and STEEM and USD on markets outside the network and report this info back to the liquidity providers - a reputation-based network that is rewarded for accuracy - anti-collusion is achieved by delaying action based on this oracle network and using moving averages.
 
 For every SMD the network creates, it creates $19 worth of STEEM.  The network distributes these to incentivize creation of great subjective content, and maintenance of their stablecoin.
 
-It's actually more complicated than that!  I don't understand the governance mechanism  - AFAICT, governance is done primarily by dictate of the original owners of the network.  They really are central-bankish.
+It's actually more complicated than that!  I don't understand the governance mechanism  - AFAICT, governance is done primarily by dictate of the original owners of the network.  They really are central-bankish in that way.
 
 ### Maker
 
 Don't have time for this.
+
 # Incentivization in Design
 
 ## A simple example
