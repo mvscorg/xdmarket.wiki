@@ -74,6 +74,8 @@ Think about that.  You can write an app, post it to the network, and go get hit 
 Your app can't communicate outside of the blockchain, but it can talk to other apps on the blockchain, and you can always write an oracle to push data to the blockchain for it to read.
 
 In V2, ethereum is changing it's consensus algo to proof of stake.  This will greatly reduce the costs to run the network in terms of electricity.  There is a lot to proof of stake and I barely grok it, nevermind all the incentives and exploits involved, yet.
+
+You can build any data structure in your ethereum app, operate on it, like an app that uses TOKENS!
   
 ### Dash
 
