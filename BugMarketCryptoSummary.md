@@ -67,7 +67,7 @@ If it's code: they accept any code that is being posted to the network, and writ
 
 If it's a request to run some code that's already on the blockchain, they accept that request, run the code with the inputs supplied in the transactions, and the code writes its results to the blockchain as an immutable record in perpetuity.
 
-The stopping problem in CS says that you can't tell if code can stop.  That's a big deal.  So ethereum requires that each transaction pay for each instruction that is run by miners, and every bit that is written to the blockchain.  User are thereby disincentivized from writing a lot of crappy and malicious stuff.  If you don't niclude enough money to run what you asked to run, you just lose all the money you included and your shit gets rolled back.  Block mined.
+The [halting problem](http://www.cgl.uwaterloo.ca/csk/halt/) in CS says that you can't tell if code can stop.  That's a big deal.  So ethereum requires that each transaction pay for each instruction that is run by miners, and every bit that is written to the blockchain.  User are thereby disincentivized from writing a lot of crappy and malicious stuff.  If you don't include enough money to run what you asked to run, you just lose all the money you included and your shit gets rolled back.  Block mined.
  
 Think about that.  You can write an app, post it to the network, and go get hit by a bus.  Your app will live on forever and scale to the transaction volume of the network, which is always increasing.  
 
