@@ -1,3 +1,8 @@
+
+# THIS REPO HAS BEEN PORTED TO BUGMARK AS PART OF THE CONSOLIDATION EFFORT
+
+See: https://github.com/mvscorg/bugmark/wiki
+
 A [Mountain View Smart Contracts](http://mountainviewsmartcontracts.com/) project.
 
 We are developing a decentralized market to connect peer-production to capital incentives.
